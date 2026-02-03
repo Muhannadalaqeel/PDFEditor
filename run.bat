@@ -1,0 +1,3 @@
+@echo off
+echo Starting PDF Section Remover...
+streamlit run app.py
